@@ -10,7 +10,7 @@ Les crédits sont des estimations de planification. La consommation réelle rest
 
 | Lot | Objectif | Crédits prévus | Consommés | État |
 | --- | --- | ---: | ---: | --- |
-| P1 | Personnages et MetaHuman | 45 | — | Prioritaire |
+| P1 | Personnages et MetaHuman | 45 | — | En cours |
 | P2 | Physique des locs et des vêtements | 40 | — | À faire |
 | C1 | Combat | 55 | — | À faire |
 | M1 | Déplacements et pouvoirs | 35 | — | À faire |
@@ -36,5 +36,6 @@ Ajouter une ligne par intervention. Reporter les dépenses mesurées dans le tab
 | Date | Lot | Modification et preuve | Test et résultat | Crédits relevés | Reprise |
 | --- | --- | --- | --- | ---: | --- |
 | 23/12/2026 | Organisation | Programme ajouté au dépôt | Aucun test Unreal effectué | — | P1, vérifier le projet et le rig |
+| 23/12/2026 | P1 · Këlan | UE 5.9.0, `outputs/BlackThunder/BlackThunder.uproject`, `/Game/KaraDuel`, `/Game/kelanMeta/MHC_Kelan`. Relevé local `P1-Kelan.md` avec empreintes des cinq fichiers. | Face au repos dans Creator, barbe non visible. Lecture désactivée car personnage sans rig. Blendshapes et textures HD absents du registre. Corps conservé. Aucun livrable Qwen identifié dans les trois commits consultés. | — | Confirmer la version et les références, vérifier les travaux locaux de Qwen, puis tester le rig, les expressions, le profil et les trois quarts. |
 
 [Consignes pour les sessions Codex](AGENTS.md)
