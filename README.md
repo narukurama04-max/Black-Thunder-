@@ -37,5 +37,6 @@ Ajouter une ligne par intervention. Reporter les dépenses mesurées dans le tab
 | --- | --- | --- | --- | ---: | --- |
 | 23/12/2026 | Organisation | Programme ajouté au dépôt | Aucun test Unreal effectué | — | P1, vérifier le projet et le rig |
 | 23/12/2026 | P1 · Këlan | UE 5.9.0, `outputs/BlackThunder/BlackThunder.uproject`, `/Game/KaraDuel`, `/Game/kelanMeta/MHC_Kelan`. Relevé local `P1-Kelan.md` avec empreintes des cinq fichiers. | Face au repos dans Creator, barbe non visible. Lecture désactivée car personnage sans rig. Blendshapes et textures HD absents du registre. Corps conservé. Aucun livrable Qwen identifié dans les trois commits consultés. | — | Confirmer la version et les références, vérifier les travaux locaux de Qwen, puis tester le rig, les expressions, le profil et les trois quarts. |
+| 24/12/2026 | Organisation · audit | Ajout de `PROJECT_STATE.md` et `CLAUDE.md`, quatre tickets proposés. | Inspection du dépôt : aucun `.uproject` ni asset versionné. Aucun test Unreal effectué. | — | Valider la répartition, puis lancer les tickets sur le PC qui détient le projet. |
 
 [Consignes pour les sessions Codex](AGENTS.md)
